@@ -37,7 +37,12 @@ author:
       url: "mailto:gianluigi.calcaterra@gmail.com"
 
 # Defaults
-defaults: []
+defaults:
+  # Pagina privata: fuori dalla sitemap
+  - scope:
+      path: "albero"
+    values:
+      sitemap: false
 
 # Plugins
 plugins:
